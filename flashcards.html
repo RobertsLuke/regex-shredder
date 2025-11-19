@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>REGEX SHREDDER</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1 class="logo">REGEX<br>SHREDDER</h1>
+            <div class="deck-name" id="deckName"></div>
+            <div class="stats">
+                <div class="stat">
+                    <span class="stat-label">PROGRESS</span>
+                    <span class="stat-value"><span id="current">1</span> / <span id="total">0</span></span>
+                </div>
+                <div class="stat wrong-stat">
+                    <span class="stat-label">MISSED</span>
+                    <span class="stat-value" id="wrongCount">0</span>
+                </div>
+            </div>
+        </header>
+
+        <div class="deck-switcher" id="deckSwitcher"></div>
+
+        <div class="card-container">
+            <div class="card" id="flashcard">
+                <div class="card-inner">
+                    <div class="card-front">
+                        <div class="question-label">QUESTION</div>
+                        <div class="content" id="question"></div>
+                    </div>
+                    <div class="card-back">
+                        <div class="answer-label">ANSWER</div>
+                        <div class="content" id="answer"></div>
+                        
+                        <div class="grade-controls">
+                            <button id="wrong" class="grade-btn wrong-btn">✗ MISSED IT</button>
+                            <button id="correct" class="grade-btn correct-btn">✓ GOT IT</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="controls">
+            <button id="prev" class="btn">← PREV</button>
+            <button id="flip" class="btn flip-btn">FLIP IT</button>
+            <button id="next" class="btn">NEXT →</button>
+        </div>
+
+        <div class="deck-controls">
+            <button id="shuffle" class="btn-small">SHUFFLE DECK</button>
+            <button id="reviewWrong" class="btn-small review-btn" disabled>REVIEW MISSED</button>
+            <button id="reset" class="btn-small">RESET</button>
+        </div>
+    </div>
+
+    <script src="decks-data.js"></script>
+    <script src="flashcard-app.js"></script>
+</body>
+</html>
